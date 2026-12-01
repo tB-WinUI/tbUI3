@@ -10,7 +10,7 @@ This initial summary records earlier development work. It does not imply that ev
 
 - Added source-level support for distinguishing approved general-distribution releases from opt-in development builds.
 - Added a development-build update preference and cumulative Welcome Wizard replay tracking, so required onboarding can be carried across skipped releases.
-- Refined the development packaging workflow to support one-time release options.
+- Established this public home for downloads, product documentation and feedback. The first build that uses it for automatic updates is pending acceptance.
 
 These changes are undergoing integration and acceptance. They are not yet a general-distribution release.
 
