@@ -10,7 +10,8 @@ This initial summary records earlier development work. It does not imply that ev
 
 - Added source-level support for distinguishing approved general-distribution releases from opt-in development builds.
 - Added a development-build update preference and cumulative Welcome Wizard replay tracking, so required onboarding can be carried across skipped releases.
-- Established this public home for downloads, product documentation and feedback. The first build that uses it for automatic updates is pending acceptance.
+- Established this public home for downloads, product documentation and feedback. The [first development preview](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.0.34) was published and its initial installation and update check were confirmed.
+- In the next development candidate, the development-build preference is exclusive to IDE Options, and the updater footer displays only the version number. This change is awaiting publication and upgrade acceptance.
 
 These changes are undergoing integration and acceptance. They are not yet a general-distribution release.
 
