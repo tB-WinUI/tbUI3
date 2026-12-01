@@ -7,7 +7,7 @@ This is the unified product roadmap for tbUI3. It covers controls, IDE enhanceme
 - [ ] Complete acceptance of the IDE add-in's toolbar layouts, theme integration, startup behavior and onboarding.
 - [ ] Validate general-distribution and opt-in development update selection, notifications, installation, rollback and recovery.
 - [ ] Validate required Welcome Wizard replay across skipped releases and normal upgrades.
-- [ ] Complete automatic upgrade and recovery acceptance from the public release repository. Initial publication, one-time installation and discovery have been confirmed. Verify that development-build opt-in is managed only in IDE Options and that the updater uses a version-only footer.
+- [ ] Complete automatic upgrade and recovery acceptance from the public release repository. Initial publication, one-time installation and discovery have been confirmed. Verify that development-build opt-in is managed only in IDE Options and that the updater uses a version-only footer and minimal native title bar while retaining normal window behavior.
 - [ ] Prepare the first approved general-distribution prerelease of the IDE add-in, independently of the unfinished control library.
 
 ## WinUI control library
