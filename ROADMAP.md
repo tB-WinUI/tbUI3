@@ -4,9 +4,9 @@ This is the unified product roadmap for tbUI3. It covers controls, IDE enhanceme
 
 ## Near-term priorities
 
-- [ ] Complete build verification and publish the approved 0.4.2.1 general-distribution preview, retaining the functionality of 0.4.2.0. Confirm both architectures and that the release appears in automatic update discovery.
+- [ ] Complete build verification and publish the approved 0.4.2.2 general-distribution preview, retaining the functionality of 0.4.2.1. Confirm both architectures and that the release appears in automatic update discovery.
 - [ ] Complete acceptance of Classic, Hybrid and Ribbon, the four WinUI3 themes, startup cover, onboarding, keyboard access and DPI handling.
-- [ ] Validate general and opt-in development update selection, including manual-install defaults, reminder persistence and correct installed/available version presentation.
+- [ ] Validate general and opt-in development update selection, including Developer mode, manual-install defaults, reminder persistence and correct installed/available version presentation.
 - [ ] Validate required Welcome Wizard replay across skipped releases and normal upgrades.
 - [ ] Verify upgrade, restore and recovery paths from public releases, including normal save/exit cancellation, multiple installations, protected forward updates and restart behavior. Initial publication, installation and discovery have been confirmed.
 - [ ] Verify content-fitted updater window, recovery view, long release notes, toast presentation and native window behavior across supported themes and DPI settings.

@@ -6,16 +6,16 @@ This initial summary records earlier development work. It does not imply that ev
 
 ## December 2, 2026
 
-### 0.4.2.1 | General public preview candidate
+### 0.4.2.2 | General public preview candidate
 
-Prepared as the general-distribution revision of the published [0.4.2.0 preview](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.0). Version 0.4.2.1 retains the same functionality and Updater 0.2.0.24, consolidating the earlier 0.4.0 and 0.4.1 development series. Build verification and publication of 0.4.2.1 are pending.
+Prepared as the general-distribution revision of the published [0.4.2.1 preview](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.1). Version 0.4.2.2 retains the functionality and Updater 0.2.0.24 of 0.4.2.1, with concise release notes designed for the updater drawer. Build verification and publication of 0.4.2.2 are pending.
 
 **IDE appearance and workflow**
 
 - Four WinUI3 themes: Light, Dark, Colorful Light and Colorful Dark, with optional additional styling and Windows accent integration.
 - Classic, Hybrid and Ribbon layouts, Quick Access commands, contextual form tools and grouped Insert commands.
 - First-run Welcome Wizard, offline bundled-resource provisioning and a workspace cover for startup.
-- General presentation is now the default for manually installed add-ins as well as general-audience installations. Development-only testing commands are hidden and the Debug Console is cleared after startup for general users.
+- Developer mode in IDE Options controls development update offers and developer-only tools. General users see a cleaner interface, with the Debug Console cleared after startup when Developer mode is inactive.
 
 **Installation, updates and recovery**
 
@@ -30,6 +30,7 @@ The release remains a preview; ongoing native acceptance is tracked in the [road
 
 ### Published previews
 
+- [0.4.2.1](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.1) was published December 2 as a development preview, introducing Developer mode with Updater 0.2.0.24.
 - [0.4.2.0](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.0) was published December 2 with Updater 0.2.0.24.
 - [0.4.1.0](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.0) was published December 1 as the earlier general preview. Broad distribution moved to the newer milestone.
 - [0.4.1.1](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.1), [0.4.1.2](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.2) and [0.4.1.3](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.3) were published as development previews containing the progressive recovery and updater refinements.
