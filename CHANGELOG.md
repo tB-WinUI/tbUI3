@@ -6,9 +6,9 @@ This initial summary records earlier development work. It does not imply that ev
 
 ## December 2, 2026
 
-### 0.4.2.0 | General public preview candidate
+### 0.4.2.1 | General public preview candidate
 
-Prepared as the next general-distribution milestone following the published 0.4.1.0 preview and subsequent 0.4.1.x development revisions. Version 0.4.2.0 consolidates their changes and includes Updater 0.2.0.24. Build verification and publication are pending; this entry describes the implemented candidate, not a claim that its download is already available.
+Prepared as the general-distribution revision of the published [0.4.2.0 preview](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.0). Version 0.4.2.1 retains the same functionality and Updater 0.2.0.24, consolidating the earlier 0.4.0 and 0.4.1 development series. Build verification and publication of 0.4.2.1 are pending.
 
 **IDE appearance and workflow**
 
@@ -30,6 +30,7 @@ The release remains a preview; ongoing native acceptance is tracked in the [road
 
 ### Published previews
 
+- [0.4.2.0](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.2.0) was published December 2 with Updater 0.2.0.24.
 - [0.4.1.0](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.0) was published December 1 as the earlier general preview. Broad distribution moved to the newer milestone.
 - [0.4.1.1](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.1), [0.4.1.2](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.2) and [0.4.1.3](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.3) were published as development previews containing the progressive recovery and updater refinements.
 
