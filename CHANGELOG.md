@@ -4,6 +4,35 @@ A single user-facing history of tbUI3, covering the control library, IDE enhance
 
 This initial summary records earlier development work. It does not imply that every feature has been released from this repository or has completed acceptance testing. Future published release entries will identify the corresponding downloadable release and its changes.
 
+## December 2, 2026
+
+### 0.4.2.0 | General public preview candidate
+
+Prepared as the next general-distribution milestone following the published 0.4.1.0 preview and subsequent 0.4.1.x development revisions. Version 0.4.2.0 consolidates their changes and includes Updater 0.2.0.24. Build verification and publication are pending; this entry describes the implemented candidate, not a claim that its download is already available.
+
+**IDE appearance and workflow**
+
+- Four WinUI3 themes: Light, Dark, Colorful Light and Colorful Dark, with optional additional styling and Windows accent integration.
+- Classic, Hybrid and Ribbon layouts, Quick Access commands, contextual form tools and grouped Insert commands.
+- First-run Welcome Wizard, offline bundled-resource provisioning and a workspace cover for startup.
+- General presentation is now the default for manually installed add-ins as well as general-audience installations. Development-only testing commands are hidden and the Debug Console is cleared after startup for general users.
+
+**Installation, updates and recovery**
+
+- Theme-aware update review and notifications, component-specific release notes, automatic discovery, reminders and version-specific suppression.
+- Update Now and Update on Exit coordinate normal IDE shutdown and verified installation; save prompts are brought to the foreground.
+- Added intentional rollback to eligible retained previous versions, with a standalone recovery path and an Open Updater entry in IDE Options for the current installation.
+- Added restore-point selection, verified reverse transactions, recovery safeguards and automatic suppression of the exact reverted-from offer without blocking newer releases.
+- Refined updater sizing to fit its content and monitor work area, release-note Expander clipping, notification divider, File > Options update glyph and installed-version display when no update is available.
+- Rollback requires a valid retained restore point; compatible helper rollback requires version 0.2.0.21 or newer. Protected-folder intentional rollback and historical downloads when backups are missing are not yet supported.
+
+The release remains a preview; ongoing native acceptance is tracked in the [roadmap](ROADMAP.md).
+
+### Published previews
+
+- [0.4.1.0](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.0) was published December 1 as the earlier general preview. Broad distribution moved to the newer milestone.
+- [0.4.1.1](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.1), [0.4.1.2](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.2) and [0.4.1.3](https://github.com/tB-WinUI/tbUI3/releases/tag/tbUI3IDE-v0.4.1.3) were published as development previews containing the progressive recovery and updater refinements.
+
 ## December 1, 2026
 
 ### Development preview
